@@ -1,0 +1,681 @@
+{
+  "categories": [
+    "Breakfast",
+    "All-Day Dining",
+    "Drinks & Wine",
+    "Desserts & Late Night"
+  ],
+  "items": [
+    {
+      "id": "avocado",
+      "name": "Garden Avocado Toast",
+      "category": "Breakfast",
+      "price": 1450,
+      "prepMinutes": 15,
+      "dietary": [
+        "Vegetarian",
+        "Dairy-Free"
+      ],
+      "description": "Charred sourdough, smashed avocado, jammy eggs and a shower of garden herbs.",
+      "optionGroup": "Egg preparation",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Poached",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Scrambled",
+          "delta": 0
+        },
+        {
+          "id": "o3",
+          "label": "Extra egg",
+          "delta": 250
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Chili flakes",
+          "delta": 0
+        },
+        {
+          "id": "e2",
+          "label": "Smoked salmon",
+          "delta": 450
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "artIndex": 0,
+      "emoji": "🥑"
+    },
+    {
+      "id": "yogurt",
+      "name": "Honey & Berry Yoghurt",
+      "category": "Breakfast",
+      "price": 950,
+      "prepMinutes": 8,
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "description": "Silky Greek yoghurt, seasonal berries, wildflower honey and toasted gluten-free granola.",
+      "optionGroup": "Yoghurt style",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Classic Greek",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Coconut",
+          "delta": 150
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra berries",
+          "delta": 200
+        },
+        {
+          "id": "e2",
+          "label": "Almonds",
+          "delta": 150
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 1,
+      "emoji": "🍓"
+    },
+    {
+      "id": "croissant",
+      "name": "Butter Croissant",
+      "category": "Breakfast",
+      "price": 650,
+      "prepMinutes": 8,
+      "dietary": [
+        "Vegetarian"
+      ],
+      "description": "Flaky, golden French pastry with cultured butter and house-made apricot preserve.",
+      "optionGroup": "Serving",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Classic",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Warm",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra jam",
+          "delta": 100
+        },
+        {
+          "id": "e2",
+          "label": "Fresh fruit",
+          "delta": 350
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 2,
+      "emoji": "🥐"
+    },
+    {
+      "id": "salmon",
+      "name": "Nordic Salmon Bagel",
+      "category": "Breakfast",
+      "price": 1650,
+      "prepMinutes": 18,
+      "dietary": [],
+      "description": "Toasted sesame bagel, smoked salmon, lemon cream cheese and crisp cucumber.",
+      "optionGroup": "Bagel",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Sesame",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Plain",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra salmon",
+          "delta": 450
+        },
+        {
+          "id": "e2",
+          "label": "Side salad",
+          "delta": 300
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 3,
+      "emoji": "🥯"
+    },
+    {
+      "id": "chicken",
+      "name": "Herb-Roasted Chicken",
+      "category": "All-Day Dining",
+      "price": 2450,
+      "prepMinutes": 30,
+      "dietary": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "description": "Lemon and rosemary chicken with golden baby potatoes and seasonal greens.",
+      "optionGroup": "Side",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Roasted potatoes",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Garden greens",
+          "delta": 0
+        },
+        {
+          "id": "o3",
+          "label": "Truffle fries",
+          "delta": 250
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra chicken",
+          "delta": 600
+        },
+        {
+          "id": "e2",
+          "label": "Herb dressing",
+          "delta": 100
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "artIndex": 4,
+      "emoji": "🍗"
+    },
+    {
+      "id": "halloumi",
+      "name": "Halloumi Harvest Bowl",
+      "category": "All-Day Dining",
+      "price": 1850,
+      "prepMinutes": 18,
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "description": "Seared halloumi, quinoa, roasted vegetables, pomegranate and lemon dressing.",
+      "optionGroup": "Dressing",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Lemon tahini",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Balsamic",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Avocado",
+          "delta": 300
+        },
+        {
+          "id": "e2",
+          "label": "Extra halloumi",
+          "delta": 400
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "artIndex": 5,
+      "emoji": "🥗"
+    },
+    {
+      "id": "burger",
+      "name": "The Grand Smash Burger",
+      "category": "All-Day Dining",
+      "price": 2250,
+      "prepMinutes": 25,
+      "dietary": [],
+      "description": "Two smashed beef patties, aged cheddar, pickles, secret sauce and crisp fries.",
+      "optionGroup": "Side",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Classic fries",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Sweet potato fries",
+          "delta": 200
+        },
+        {
+          "id": "o3",
+          "label": "Green salad",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra patty",
+          "delta": 550
+        },
+        {
+          "id": "e2",
+          "label": "Crispy bacon",
+          "delta": 300
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 6,
+      "emoji": "🍔"
+    },
+    {
+      "id": "pasta",
+      "name": "Wild Mushroom Tagliatelle",
+      "category": "All-Day Dining",
+      "price": 2150,
+      "prepMinutes": 24,
+      "dietary": [
+        "Vegetarian"
+      ],
+      "description": "Silky ribbons of pasta, woodland mushrooms, pecorino and a touch of truffle.",
+      "optionGroup": "Portion",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Large",
+          "delta": 500
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra mushrooms",
+          "delta": 300
+        },
+        {
+          "id": "e2",
+          "label": "Truffle oil",
+          "delta": 250
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 7,
+      "emoji": "🍝"
+    },
+    {
+      "id": "lemonade",
+      "name": "Lemon & Mint Fizz",
+      "category": "Drinks & Wine",
+      "price": 750,
+      "prepMinutes": 5,
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "description": "Fresh lemon, garden mint, sparkling water and a splash of agave.",
+      "optionGroup": "Size",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Large",
+          "delta": 200
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra mint",
+          "delta": 0
+        },
+        {
+          "id": "e2",
+          "label": "Ginger",
+          "delta": 100
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "artIndex": 8,
+      "emoji": "🍋"
+    },
+    {
+      "id": "espresso",
+      "name": "Signature Espresso",
+      "category": "Drinks & Wine",
+      "price": 400,
+      "prepMinutes": 5,
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "description": "A balanced, rich house roast with notes of cacao and caramel.",
+      "optionGroup": "Size",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Single",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Double",
+          "delta": 150
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Oat milk",
+          "delta": 100
+        },
+        {
+          "id": "e2",
+          "label": "Vanilla syrup",
+          "delta": 100
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 9,
+      "emoji": "☕"
+    },
+    {
+      "id": "wine",
+      "name": "Coastal White Wine",
+      "category": "Drinks & Wine",
+      "price": 950,
+      "prepMinutes": 5,
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "description": "Chilled, crisp dry white wine with citrus blossom and mineral notes.",
+      "optionGroup": "Serving",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Glass",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Bottle",
+          "delta": 2800
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Olives",
+          "delta": 350
+        },
+        {
+          "id": "e2",
+          "label": "Salted almonds",
+          "delta": 300
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 10,
+      "emoji": "🥂"
+    },
+    {
+      "id": "hibiscus",
+      "name": "Iced Hibiscus & Berry",
+      "category": "Drinks & Wine",
+      "price": 650,
+      "prepMinutes": 6,
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "description": "Slow-steeped hibiscus tea, crushed berries, lemon and plenty of ice.",
+      "optionGroup": "Sweetness",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Unsweetened",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Lightly sweetened",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra berries",
+          "delta": 150
+        },
+        {
+          "id": "e2",
+          "label": "Fresh ginger",
+          "delta": 100
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 11,
+      "emoji": "🫐"
+    },
+    {
+      "id": "fondant",
+      "name": "Dark Chocolate Fondant",
+      "category": "Desserts & Late Night",
+      "price": 1100,
+      "prepMinutes": 18,
+      "dietary": [
+        "Vegetarian"
+      ],
+      "description": "An indulgent warm chocolate cake with a molten centre and vanilla gelato.",
+      "optionGroup": "Serving",
+      "options": [
+        {
+          "id": "o1",
+          "label": "With gelato",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "With berries",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra gelato",
+          "delta": 250
+        },
+        {
+          "id": "e2",
+          "label": "Chocolate sauce",
+          "delta": 150
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "artIndex": 12,
+      "emoji": "🍫"
+    },
+    {
+      "id": "cheesecake",
+      "name": "Lemon Cloud Cheesecake",
+      "category": "Desserts & Late Night",
+      "price": 1000,
+      "prepMinutes": 10,
+      "dietary": [
+        "Vegetarian"
+      ],
+      "description": "Creamy lemon cheesecake, buttery biscuit crumb and a whisper of toasted meringue.",
+      "optionGroup": "Topping",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Lemon curd",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Berry compote",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Whipped cream",
+          "delta": 150
+        },
+        {
+          "id": "e2",
+          "label": "Fresh berries",
+          "delta": 200
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 13,
+      "emoji": "🍰"
+    },
+    {
+      "id": "gelato",
+      "name": "Artisan Vanilla Gelato",
+      "category": "Desserts & Late Night",
+      "price": 800,
+      "prepMinutes": 5,
+      "dietary": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "description": "Madagascan vanilla bean gelato, churned until impossibly smooth.",
+      "optionGroup": "Portion",
+      "options": [
+        {
+          "id": "o1",
+          "label": "Two scoops",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Three scoops",
+          "delta": 250
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Chocolate chips",
+          "delta": 120
+        },
+        {
+          "id": "e2",
+          "label": "Caramel sauce",
+          "delta": 150
+        }
+      ],
+      "available": false,
+      "featured": false,
+      "artIndex": 14,
+      "emoji": "🍨"
+    },
+    {
+      "id": "popcorn",
+      "name": "Chili Truffle Popcorn",
+      "category": "Desserts & Late Night",
+      "price": 700,
+      "prepMinutes": 7,
+      "dietary": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Spicy"
+      ],
+      "description": "Freshly popped corn, fragrant truffle oil, sea salt and a gentle chili kick.",
+      "optionGroup": "Seasoning",
+      "options": [
+        {
+          "id": "o1",
+          "label": "House chili",
+          "delta": 0
+        },
+        {
+          "id": "o2",
+          "label": "Extra chili",
+          "delta": 0
+        }
+      ],
+      "extras": [
+        {
+          "id": "e1",
+          "label": "Extra truffle oil",
+          "delta": 150
+        },
+        {
+          "id": "e2",
+          "label": "Smoked paprika",
+          "delta": 0
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "artIndex": 15,
+      "emoji": "🍿"
+    }
+  ]
+}

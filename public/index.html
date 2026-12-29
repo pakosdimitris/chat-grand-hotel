@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ed">
+  <meta name="description" content="Order freshly prepared food and drinks to your room at ChatGPT Grand Hotel.">
+  <title>ChatGPT Grand Hotel — In-Room Dining</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="topbar wrap">
+      <a href="#menu" class="brand" id="brand" aria-label="ChatGPT Grand Hotel — In-Room Dining, menu">
+        <span class="brand-mark" aria-hidden="true">CG</span>
+        <span class="brand-name">ChatGPT Grand Hotel<span>IN-ROOM DINING</span></span>
+      </a>
+      <div class="header-actions">
+        <span class="kitchen" id="kitchen-status"><span class="status-dot"></span> Connecting to kitchen…</span>
+        <button class="room-button" id="room-button" type="button" aria-label="Switch room"><span class="room-icon" aria-hidden="true">⌂</span><span id="room-label">Room 204</span><span aria-hidden="true">⌄</span></button>
+        <button type="button" id="theme-button" class="icon-btn theme-button" aria-label="Switch to dark theme" title="Toggle color theme">☾</button>
+        <button class="cart-button" id="cart-button" type="button" aria-label="Open cart">
+          <span aria-hidden="true" class="bag-icon">▢</span><span>Cart <strong id="cart-count">0</strong><span class="cart-subtotal" id="cart-subtotal"> · €0.00</span></span>
+        </button>
+      </div>
+    </div>
+    <div class="navline">
+      <nav class="wrap nav" aria-label="Main navigation">
+        <button id="nav-menu" class="nav-tab active" aria-current="page">Menu</button>
+        <button id="nav-orders" class="nav-tab">My Orders <span id="order-count" class="count" aria-live="polite">0</span></button>
+        <span class="nav-aside">Prepared · with care · delivered to your door</span>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap main">
+    <section id="menu-view" aria-labelledby="menu-heading">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow">THE IN-ROOM DINING EXPERIENCE</div>
+          <h1 id="menu-heading">A moment<br>to savour.</h1>
+          <p>From slow mornings to late-night cravings, enjoy freshly prepared favourites in the comfort of your room.</p>
+          <a class="hero-link" href="#catalog">Explore the menu <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-photo" aria-label="Roasted chicken with vegetables and herbs" role="img"><div class="hero-art art4"></div><div class="hero-photo-caption">Freshly prepared, just for you.</div></div>
+      </section>
+      <section id="catalog" aria-labelledby="catalog-heading">
+        <div class="section-head">
+          <div><h2 id="catalog-heading">Discover the menu</h2><p class="muted">Thoughtfully crafted plates, from dawn to dusk.</p></div>
+          <label class="sort-label" for="sort">Sort by <select id="sort"><option value="featured">Featured</option><option value="price">Price: Low to High</option><option value="prep">Prep Time</option></select></label>
+        </div>
+        <div class="filter-panel">
+          <div class="search-wrap"><span aria-hidden="true">⌕</span><label class="sr-only" for="search">Search the menu</label><input id="search" type="search" placeholder="Search dishes, drinks, ingredients…"></div>
+          <div class="categories" id="categories" aria-label="Menu categories"></div>
+          <div class="diet-row"><span class="diet-label">Dietary preferences</span><div class="diet-filters" id="diet-filters"></div><button id="clear-filters" class="link-button" type="button" hidden>Clear filters</button></div>
+        </div>
+        <div class="result-bar"><span id="result-count" aria-live="polite">Loading menu…</span><span>Prices in EUR · VAT calculated at checkout</span></div>
+        <div id="menu-grid" class="menu-grid" aria-busy="true"><div class="loading">Preparing your menu…</div></div>
+      </section>
+    </section>
+    <section id="orders-view" hidden aria-labelledby="orders-heading">
+      <div class="orders-heading"><div><div class="eyebrow">YOUR STAY</div><h1 id="orders-heading">My orders</h1><p id="orders-subheading" class="muted"></p></div><button class="button secondary" id="orders-menu">Browse menu</button></div>
+      <div id="orders-body" aria-busy="true"><div class="loading">Loading your orders…</div></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>ChatGPT Grand Hotel — In-Room Dining</span><span>Made for restful stays. Need assistance? Contact the front desk.</span></div></footer>
+  <dialog id="modal" class="modal" aria-labelledby="modal-heading"><div id="modal-content"></div></dialog>
+  <dialog id="drawer" class="drawer" aria-labelledby="drawer-heading"><div id="drawer-content"></div></dialog>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+</body>
+</html>

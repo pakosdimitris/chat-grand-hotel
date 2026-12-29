@@ -1,0 +1,4 @@
+data/orders.json
+data/*.tmp
+node_modules/
+.env
